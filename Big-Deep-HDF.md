@@ -2,4 +2,10 @@ Welcome to the HDF data container study wiki!
 
 HDF5 is a flexible data container that can boost your scientific research by shortening time for data preparation, access, and query.
 
-This study demonstrates that how you can re-organize your data to get your results fast. 
+This study demonstrates that how you can re-organize and engineer your data to get your results fast.
+ 
+# Chunking
+
+# Compression
+
+# Other Container that use HDF5
