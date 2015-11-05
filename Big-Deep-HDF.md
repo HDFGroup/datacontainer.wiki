@@ -27,7 +27,7 @@ MATLAB store data in MAT file format that is based on HDF5 [3] because of its ou
 >Rechunking your data can improve the performance of the load operation. To rechunk data, use the 
 >HDF5 command-line tools, which are part of the HDF5 distribution.
 
-Unfortunately, MathWorks doesn't disclose what chunking and compression heuristic they use in saving data in .mat file. 
+Unfortunately, MathWorks doesn't disclose what chunking and compression heuristic they use in saving data in .mat file. The above statement is quite confusing. From our understanding, MATLAB doesn't use either chunking or compression in .mat file and leaves it to users to chunk and compress data to improve performance. 
 However, good thing is that you can integrate MapReduce framework [4] and measure its performance really easily with MATLAB. 
 
 ## PyTable
