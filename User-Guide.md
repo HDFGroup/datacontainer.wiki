@@ -32,7 +32,7 @@ We've downloaded x amount of the following data products.
 ## Searching for points matching criteria
 
 Scientists need to ingest data that are only relevant to their research. 
-[Filtering](https://www.safaribooksonline.com/library/view/mapreduce-design-patterns/9781449341954/ch03.html)Filtering] is very common pattern in MapReduce. 
+[Filtering](https://www.safaribooksonline.com/library/view/mapreduce-design-patterns/9781449341954/ch03.html) is very common pattern in MapReduce. 
 
 ## Taking time slices and converting them into time series at a global scale
 
