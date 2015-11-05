@@ -6,17 +6,26 @@
 5. If performance is not good, repeat 2-4.
 
 # Installation
+
+
 If you have an access to OSDC, an OSDC instance (Amazon EC2 image) is already created. 
 That will be the easiest way to duplicate our study results.
 It also has large set of public data which includes ASTER/MODIS.
  
 If you want to duplicate the software stack used in OSDC instance, use docker.
  
+## Dependencies
+
+### Hardware
+1. 24G RAM
+
+### Software
 If docker is not available, install the following softwares:
 
-1. The latest hdf5 with virtual layer and SWMR support.
-2. h5py
+1. The latest hdf5-1.10.x with virtual layer and SWMR support
+2. h5py-
 3. etc.
+
 
 # Usage
 
