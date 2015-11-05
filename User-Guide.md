@@ -27,6 +27,7 @@ We've downloaded x amount of the following data products.
 * MERRA
 * TRMM
 * MODIS
+* NCEP
 
 
 ## Searching for points matching criteria
