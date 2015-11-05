@@ -11,9 +11,11 @@ To simulate different chunk size efficiently, you can try h5repack and h5perf, w
 
 # Compression
 
-It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck like slow network / disk compression can boost the overall performance of data analytics.  
+It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck (e.g., slow network / disk compared to CPU) compression can boost the overall performance of your data analytics.  
 
 # Other Container that uses HDF5
+
+Chunking and compression always go together. 
 
 ## MATLAB
 
@@ -26,6 +28,7 @@ Unfortunately, MathWorks doesn't disclose what chunking heuristic they use in sa
 However, good thing is that you can integrate MapReduce framework [4] and measure its performance really easily with MATLAB. 
 
 ## PyTable
+
 
 # References
 1. http://www.unidata.ucar.edu/blogs/developer/en/entry/chunking_data_choosing_shapes
