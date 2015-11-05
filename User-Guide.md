@@ -8,6 +8,7 @@
 # Installation
 If you have an access to OSDC, an OSDC instance (Amazon EC2 image) is already created. 
 That will be the easiest way to duplicate our study results.
+It also has large set of public data which includes ASTER/MODIS.
  
 If you want to duplicate the software stack used in OSDC instance, use docker.
  
