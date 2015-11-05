@@ -68,9 +68,17 @@ The interesting part of this project is that data preparation time also counts a
 We've tested on ____ hardware platforms. The table below summarizes results.
 
 ## Data Ingestion
+
+### Time
 |Task| Read 'Raw'| Save as 'Container'|
 |----|-----------|--------------------|
 |a   | 3ms       | 100ms              |
+
+### Storage
+
+### Memory
+This metric measures the maximum allowable data chunk in memory normalized by the amount of main memory available. 
+
 
 ## Data Preparation/Preporcessing
 
