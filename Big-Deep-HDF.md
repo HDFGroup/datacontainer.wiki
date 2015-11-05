@@ -7,7 +7,7 @@ This study demonstrates that how you can re-organize and _engineer_ your HDF5 to
 
 Determining optimal chunk size depends on many parameters - data access pattern, memory size, and disk I/O characteristics. Therefore, it needs a lot of engineering effort but there are good heuristics [1,2].
 
-To simulate different chunk size efficiently, you can try [h5repack](https://www.hdfgroup.org/HDF5/Tutor/cmdtooledit.html) and [h5perf](https://www.hdfgroup.org/HDF5/doc/Tools/h5perf_parallel/h5perf_parallel.pdf) which are command line tools. Unfortunately, there is no easy to use GUI tool that can change chunk parameters, benchmark performance, and visualize result.  
+To simulate different chunk size efficiently, you can try [h5repack](https://www.hdfgroup.org/HDF5/Tutor/cmdtooledit.html) and [h5perf_serial](https://www.hdfgroup.org/HDF5/doc/RM/Tools/h5perf_serial.htm) which are command line tools. Unfortunately, there is no easy to use GUI tool that can change chunk parameters, benchmark performance, and visualize result.  
 
 # Compression
 
