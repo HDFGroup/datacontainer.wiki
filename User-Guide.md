@@ -28,12 +28,20 @@ We've downloaded x amount of the following data products.
 * TRMM
 * MODIS
 
-## Searching for points matching criteria
+## Data Ingestion
+
+### Searching for points matching criteria
 Scientists need to ingest data that are only relevant to their research. 
 
-## Taking time slices and converting them into time series at a global scale
+### Taking time slices and converting them into time series at a global scale
 
-## Computing anomaly time series from the actual time series. 
+## Data Preparation
+### Computing anomaly time series from the actual time series. 
+
+### Filtering 
+
+[Filtering](https://www.safaribooksonline.com/library/view/mapreduce-design-patterns/9781449341954/ch03.html)Filtering] is very common pattern in MapReduce. 
+
 
 ## Sorting data
 
