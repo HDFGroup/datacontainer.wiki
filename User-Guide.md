@@ -17,7 +17,9 @@ If you want to duplicate the software stack used in OSDC instance, use docker.
 ## Dependencies
 
 ### Hardware
-1. 24G RAM
+1. 8-core CPU
+2. 24G RAM
+3. 1PB of Disk Space
 
 ### Software
 If docker is not available, install the following softwares:
