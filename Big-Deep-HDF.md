@@ -5,7 +5,7 @@ This study demonstrates that how you can re-organize and _engineer_ your HDF5 to
  
 # Chunking
 
-Determining optimal chunk size depends on many parameters - data access pattern, memory size, and disk layout. Therefore, it needs a lot of engineering effort but there are good heuristics.
+Determining optimal chunk size depends on many parameters - data access pattern, memory size, and disk I/O characteristics. Therefore, it needs a lot of engineering effort but there are good heuristics [1,2].
 
 To simulate different chunk size efficiently, you can try h5repack and h5perf, which is a command line tool. Unfortunately, there is no easy to use GUI tool that can change chunk parameters, benchmark performance, and visualize result.  
 
@@ -23,6 +23,7 @@ MATLAB store data in MAT file format that is based on HDF5 [3] because of its ou
 >HDF5 command-line tools, which are part of the HDF5 distribution.
 
 Unfortunately, MathWorks doesn't disclose what chunking heuristic they use in saving data in .mat file. 
+However, good thing is that you can integrate MapReduce framework [4] and measure its performance really easily with MATLAB. 
 
 ## PyTable
 
@@ -30,4 +31,5 @@ Unfortunately, MathWorks doesn't disclose what chunking heuristic they use in sa
 1. http://www.unidata.ucar.edu/blogs/developer/en/entry/chunking_data_choosing_shapes
 2. http://www.pytables.org/usersguide/optimization.html
 3. http://stackoverflow.com/questions/4950630/matlab-differences-between-mat-versions
+4. http://www.mathworks.com/help/matlab/ref/mapreduce.html#outputarg_outds
 
