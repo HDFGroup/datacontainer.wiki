@@ -44,7 +44,7 @@ We've downloaded the following data products.
 
 * MERRA
 * TRMM
-* MODIS
+* [MODIS](https://www.opensciencedatacloud.org/publicdata/modis/)
 
 
 
