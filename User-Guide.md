@@ -20,6 +20,22 @@ If docker is not available, install the following softwares:
 
 # Usage
 
+## Data products Tested
+
+We've downloaded x amount of the following data products. 
+
+* MERRA
+* TRMM
+* MODIS
+
+## Searching for points matching criteria
+Scientists need to ingest data that are only relevant to their research. 
+
+## Taking time slices and converting them into time series at a global scale
+
+## Computing anomaly time series from the actual time series. 
+
+## Sorting data
 
 # Benchmark Results
 
@@ -34,4 +50,3 @@ Users can determine what would be best for their use cases (science problems).
 # Demo
 
 We've created a demo application that utilizes HDF5 models with NCEP data.
-
