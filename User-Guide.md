@@ -1,7 +1,7 @@
 This is under construction and mainly for developers at this point. 
 
 # Workflow
-1. Download NCEP/HDF/Whatever data.
+1. Download terra bytes of NASA HDF data.
 2. Run xxx python script to create HDF5 with different chunking/compression parameters and (virtual) data organization.
 3. Run common science problems (e.g., sort/subset/calculate min or max) on the HDF5 file from 2.
 4. Measure performance. 
