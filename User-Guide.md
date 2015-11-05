@@ -35,12 +35,16 @@ If docker is not available, install the following softwares manually
 
 ## Data products Tested
 
-We've downloaded x amount of the following data products. 
+We've downloaded the following data products. 
+
+|Format  |Product   |# of files|Location           |
+|--------|----------|----------|-------------------|
+|HDF-EOS5|GSSTF NCEP|7850      |s3://hdfdata/ncep3/|
 
 * MERRA
 * TRMM
 * MODIS
-* NCEP
+
 
 
 ## Searching for points matching criteria
