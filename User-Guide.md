@@ -1,8 +1,8 @@
 # Workflow
 
-1. Download NCEP data.
-2. Run xxx python script with different chunking/compression parameters.
-3. Run sort/subset/etc. science problems on HDF5 container.
+1. Download NCEP/HDF/Whatever data.
+2. Run xxx python script to create HDF5 with different chunking/compression parameters and (virtual) data organization.
+3. Run sort/subset science problems on HDF5 file.
 4. Measure performance. 
 5. If performance is not good, repeat 2-4.
 
