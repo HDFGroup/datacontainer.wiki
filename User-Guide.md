@@ -7,6 +7,8 @@ This is under construction and mainly for developers at this point.
 4. Measure performance. 
 5. If performance is not good, repeat 2-4.
 
+Unfortunately, HDF5 doesn't provide any tool for step 3. 
+
 # Installation
 
 ## OSDC
