@@ -36,7 +36,7 @@ Scientists need to ingest data that are only relevant to their research.
 
 ## Taking time slices and converting them into time series at a global scale
 
-## Computing anomaly, average from the actual time series. 
+## Detecting anomaly and computing average/min/max/stdev from the actual time series. 
 
 ## Computing pairwise similarity between different climate variables
 
