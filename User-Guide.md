@@ -7,23 +7,21 @@
 
 # Installation
 
-
+## OSDC
 If you have an access to OSDC, an OSDC instance (Amazon EC2 image) is already created. 
 That will be the easiest way to duplicate our study results.
 It also has large set of public data which includes ASTER/MODIS.
- 
-If you want to duplicate the software stack used in OSDC instance, use docker.
- 
-## Dependencies
 
-### Hardware
+## Hardware Requirement
 1. 8-core CPU
 2. 24G RAM
 3. 1PB of Disk Space
 
-### Software
-If docker is not available, install the following softwares:
 
+### Software Requirement
+If you want to duplicate the software stack used in OSDC instance, use docker.
+If docker is not available, install the following softwares manually 
+ 
 1. The latest hdf5-1.10.x with virtual layer and SWMR support
 2. h5py-
 3. etc.
