@@ -24,7 +24,7 @@ MATLAB store data in MAT file format that is based on HDF5 [3] because of its ou
 >Version 7.3 MAT-files use an HDF5-based format that stores data in compressed chunks. The time required to load >part of a variable from a Version 7.3 MAT-file depends on how that data is stored across one or more chunks. Each >chunk that contains any portion of the data you want to load must be fully uncompressed to access the data. >Rechunking your data can improve the performance of the load operation. To rechunk data, use the 
 >HDF5 command-line tools, which are part of the HDF5 distribution.
 
-Unfortunately, MathWorks doesn't disclose what chunking heuristic they use in saving data in .mat file. 
+Unfortunately, MathWorks doesn't disclose what chunking and compression heuristic they use in saving data in .mat file. 
 However, good thing is that you can integrate MapReduce framework [4] and measure its performance really easily with MATLAB. 
 
 ## PyTable
