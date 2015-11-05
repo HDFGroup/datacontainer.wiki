@@ -37,9 +37,10 @@ If docker is not available, install the following softwares manually
 
 We've downloaded the following data products. 
 
-|Format  |Product   |# of files|Location           |
-|--------|----------|----------|-------------------|
-|HDF-EOS5|GSSTF NCEP|7850      |s3://hdfdata/ncep3/|
+|Format  |Product   |# of files|Location            |
+|--------|----------|----------|--------------------|
+|HDF-EOS5|GSSTF NCEP|7850      |s3://hdfdata/ncep3/ |
+|netCDF4 |CORTAD    |8         |s3://hdfdata/cortad/|
 
 * MERRA
 * TRMM
