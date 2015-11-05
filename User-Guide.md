@@ -28,22 +28,26 @@ We've downloaded x amount of the following data products.
 * TRMM
 * MODIS
 
-## Data Ingestion
 
-### Searching for points matching criteria
+## Searching for points matching criteria
+
 Scientists need to ingest data that are only relevant to their research. 
-
-### Taking time slices and converting them into time series at a global scale
-
-## Data Preparation
-### Computing anomaly time series from the actual time series. 
-
-### Filtering 
-
 [Filtering](https://www.safaribooksonline.com/library/view/mapreduce-design-patterns/9781449341954/ch03.html)Filtering] is very common pattern in MapReduce. 
 
+## Taking time slices and converting them into time series at a global scale
 
-## Sorting data
+## Computing anomaly, average from the actual time series. 
+
+## Computing pairwise similarity between different climate variables
+
+This cartesian product pattern is very expensive O(n^2) and memory intensive.
+
+## Sorting all data
+
+
+## Combining results from multiple jobs
+
+Scientists need to compare different climate models on the same data.
 
 # Benchmark Results
 
