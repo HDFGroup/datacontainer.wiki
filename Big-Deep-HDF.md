@@ -5,9 +5,24 @@ This study demonstrates that how you can re-organize and _engineer_ your HDF5 to
  
 # Chunking
 
+Determining optimal chunk size depends on many parameters - data access pattern, memory size, and disk layout. Therefore, it needs a lot of engineering effort but there are good heuristics.
+
+To simulate different chunk size efficiently, you can try h5repack and h5perf, which is a command line tool. Unfortunately, there is no easy to use GUI tool that can change chunk parameters, benchmark performance, and visualize result.  
+
 # Compression
+
+It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck like slow network / disk compression can boost the overall performance of data analytics.  
 
 # Other Container that uses HDF5
 
+## MATLAB
+
+MATLAB store data in MAT file format that is based on HDF5 [3] because of its outstanding performance. For example, loading a medical imaging stored in HDF5 is 10x faster than DICOM. 
+
 ## PyTable
+
+# References
+1. http://www.unidata.ucar.edu/blogs/developer/en/entry/chunking_data_choosing_shapes
+2. http://www.pytables.org/usersguide/optimization.html
+3. http://stackoverflow.com/questions/4950630/matlab-differences-between-mat-versions
 
