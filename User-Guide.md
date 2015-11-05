@@ -25,7 +25,7 @@ If docker is not available, install the following softwares:
 
 Although results can vary depending on what cloud configuration and software stacks used, we tried our best to get the objective results. 
 
-The interesting part of this project is that data preparation time also counts and matters. Other teams of this study project investigates Hadoop, SciSpark, SciDB, etc. and all of them require some pre-processing of original HDF data. 
+The interesting part of this project is that data preparation time also counts and matters. Other teams of this study project investigates Hadoop, SciSpark, SciDB, etc. and all of them require some pre-processing of original HDF data. This means, no matter how fast your data analytics run it is useless if pre-processing requires too much effort with enormous time. 
 
 We've tested on ____ hardware platforms. The table below summarizes results.
 
