@@ -22,6 +22,8 @@ If docker is not available, install the following softwares:
 
 # Benchmark Results
 
+Although results can vary depending on what cloud configuration and software stacks used, we tried our best to get the objective results. 
+
 We've tested on ____ hardware platforms. The table below summarizes results.
 
 Users can determine what would be best for their use cases (science problems).
