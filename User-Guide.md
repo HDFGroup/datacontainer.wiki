@@ -67,8 +67,20 @@ The interesting part of this project is that data preparation time also counts a
 
 We've tested on ____ hardware platforms. The table below summarizes results.
 
+## Data Ingestion
+|Task| Read 'Raw'| Save as 'Container'|
+|----|-----------|--------------------|
+|a   | 3ms       | 100ms              |
+
+## Data Preparation/Preporcessing
+
+## Data Analysis
+
+## Result reporting
+
+
 Users can determine what would be best for their use cases (science problems).
 
-# Demo
+# Demo Application
 
 We've created a demo application that utilizes HDF5 models with NCEP data.
