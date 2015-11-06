@@ -12,9 +12,14 @@ Unfortunately, HDF5 doesn't provide any tool for step 3. You need to create your
 # Installation
 
 ## OSDC
-If you have an access to OSDC, an OSDC instance (Amazon EC2 image) is already created. 
+If you have an access to OSDC, an OSDC instance (Amazon EC2 Ubuntu Linux image) is already created. 
 That will be the easiest way to duplicate our study results.
-It also has large set of public data which includes ASTER/MODIS.
+
+It also has large set of public data which includes ASTER/MODIS. 
+The public data can be downloaded via UDR. 
+UDR requires openssl library and header to compile it. 
+
+`sudo apt-get install libssl-dev`
 
 ## Hardware Requirement
 1. 8-core CPU
