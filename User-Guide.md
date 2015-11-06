@@ -44,6 +44,8 @@ If docker is not available, install the following softwares manually
 
 # Usage
 
+The jobs directory contains usage examples.   
+
 ## Data products Tested
 
 We've downloaded the following data products. 
