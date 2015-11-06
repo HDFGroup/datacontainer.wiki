@@ -23,6 +23,10 @@ UDR requires openssl library and header to compile it.
 
 `sudo apt-get install libssl-dev`
 
+However, OSDC is not ready for udr yet.
+The udr is already installed on ~ubuntu/bin for future use. 
+
+
 ## Hardware Requirement
 1. 8-core CPU
 2. 24G RAM
