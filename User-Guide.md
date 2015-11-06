@@ -14,6 +14,7 @@ Unfortunately, HDF5 doesn't provide any tool for step 3. You need to create your
 ## OSDC
 If you have an access to OSDC, an OSDC instance (Amazon EC2 Ubuntu Linux image) is already created. 
 That will be the easiest way to duplicate our study results.
+The instance has only 5G of free space under /.
 
 It also has large set of public data which includes ASTER/MODIS. 
 The public data can be downloaded via UDR. 
