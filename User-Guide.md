@@ -12,7 +12,7 @@ Unfortunately, HDF5 doesn't provide any tool for step 3. You need to create your
 # Installation
 
 ## OSDC
-If you have an access to OSDC, an OSDC instance (Amazon EC2 Ubuntu Linux image) is already created.
+If you have an access to OSDC [1], an OSDC instance (Amazon EC2 Ubuntu Linux image) is already created.
 Please read [tips](https://github.com/HDFGroup/datacontainer/blob/master/docs/osdc_tips.rst) if you haven't used OSDC before.
 That will be the easiest way to duplicate our study results.
 The instance has only 5G of free space under /.
@@ -112,3 +112,6 @@ Users can determine what would be best for their use cases (science problems).
 # Demo Application
 
 We've created a demo application that utilizes HDF5 models with NCEP data.
+
+# References
+1. http://www.cse.buffalo.edu/faculty/tkosar/datacloud2012/papers/datacloud2012_paper_1.pdf
