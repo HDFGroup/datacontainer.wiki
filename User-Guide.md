@@ -31,7 +31,7 @@ The udr is already installed on ~ubuntu/bin for future use.
 1. 8-core CPU
 2. 24G RAM
 3. 1PB of Disk Space
-4. 50 MB/s network speed between Ubuntu image instance and Chef storage.
+4. 50 MB/s network speed between Ubuntu image instance and Ceph (S3) storage.
 
 ### Software Requirement
 If you want to duplicate the software stack used in OSDC instance, use docker.
