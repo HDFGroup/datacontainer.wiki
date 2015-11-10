@@ -117,3 +117,4 @@ We've created a demo application that utilizes HDF5 models with NCEP data.
 
 # References
 1. http://www.cse.buffalo.edu/faculty/tkosar/datacloud2012/papers/datacloud2012_paper_1.pdf
+2. http://wr.informatik.uni-hamburg.de/research/projects/icomex/mafisc
