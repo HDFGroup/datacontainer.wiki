@@ -18,6 +18,11 @@ We used 720, 1440 because NCEP's dataset has size of [720][1440] with float32 (=
 (45, 180)
 ```
 
+For Unidata chunking heuristic, we used 1, 720, 1440 because it works only for 3D dataset. It returned
+```
+(22, 46)
+```
+
 
 To simulate different chunk size efficiently, you can try [h5repack](https://www.hdfgroup.org/HDF5/Tutor/cmdtooledit.html) and [h5perf_serial](https://www.hdfgroup.org/HDF5/doc/RM/Tools/h5perf_serial.htm) which are command line tools. Unfortunately, there is no easy to use GUI tool that can change chunk parameters, benchmark performance, and visualize result.  
 
