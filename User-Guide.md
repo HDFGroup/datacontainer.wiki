@@ -99,6 +99,7 @@ We've tested on ____ hardware platforms. The table below summarizes results.
 
 ### Storage
 
+
 ### Memory
 This metric measures the maximum allowable data chunk in memory normalized by the amount of main memory available. 
 
