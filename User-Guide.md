@@ -95,7 +95,7 @@ We've tested on ____ hardware platforms. The table below summarizes results.
 |Task  |Instance   | Time |Data |Note                                         |
 |------|---------- |------|-----|---------------------------------------------|
 |Repack| m1.small 2GB 1 VCPU  10GB Disk  | 20m  |NCEP | year 1992 (365 files) / gzip=9 chunk=45x180 |
-
+|Repack| m1.small 2GB 1 VCPU  10GB Disk  | 6h  |NCEP | 7850 files / gzip=9 chunk=22x46 |   
 
 ### Storage
 
