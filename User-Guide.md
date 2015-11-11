@@ -92,9 +92,9 @@ We've tested on ____ hardware platforms. The table below summarizes results.
 ## Data Ingestion
 
 ### Time
-|Task  |Instance  | RAM| CPU    | Disk Space | Time |Data |Note                                         |
-|------|----------|----|--------|------------|------|-----|---------------------------------------------|
-|Repack| m1.small | 2GB| 1 VCPU | 10GB Disk  | 20m  |NCEP | year 1992 (365 files) / gzip=9 chunk=45x180 |
+|Task  |Instance   | Time |Data |Note                                         |
+|------|---------- |------|-----|---------------------------------------------|
+|Repack| m1.small 2GB 1 VCPU  10GB Disk  | 20m  |NCEP | year 1992 (365 files) / gzip=9 chunk=45x180 |
 
 
 ### Storage
