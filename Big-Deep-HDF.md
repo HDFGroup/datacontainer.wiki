@@ -30,6 +30,10 @@ To simulate different chunk size efficiently, you can try [h5repack](https://www
 
 It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck (e.g., slow network / disk compared to CPU) compression can boost the overall performance of your data analytics.  
 
+# Splitting
+
+It is possible to split datasets in one file into multiple files. 
+
 # Other Container that uses HDF5
 
 Chunking and compression always go together. 
@@ -75,6 +79,8 @@ It seems that MATLAB asks users to chunk and compress data to improve performanc
 However, good thing is that you can integrate MapReduce framework [4] and measure its performance really easily with MATLAB. 
 
 ## PyTable
+
+PyTable uses blosc compression.
 
 
 # References
