@@ -91,7 +91,8 @@ However, good thing is that you can integrate MapReduce framework [4] and measur
 
 ## PyTable
 
-PyTable uses blosc compression, which is known to be very fast.
+PyTable uses blosc compression, which is known to be very fast. In addition, it allows you to query data in SQL style. 
+
 
 
 # References
