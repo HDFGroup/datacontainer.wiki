@@ -42,7 +42,7 @@ Copying file <GSSTF_NCEP.3.1992.05.29.he5> and object </HDFEOS/GRIDS/NCE\
 P/Data Fields/Tair_2m> to file <GSSTF_NCEP.3.1992.05.29.tair.he5> and ob\
 ject <Tair_2m>
 ```
-
+From the above example, the original 16M file becomes 4M copied file. 
 
 # Other Container that uses HDF5
 
