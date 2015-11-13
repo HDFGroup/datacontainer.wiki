@@ -43,11 +43,11 @@ Copying file <GSSTF_NCEP.3.1992.05.29.he5> and object </HDFEOS/GRIDS/NCE\
 P/Data Fields/Tair_2m> to file <GSSTF_NCEP.3.1992.05.29.tair.he5> and ob\
 ject <Tair_2m>
 ```
-From the above example, the original 16M file becomes 4M copied file. 
+From the above example, the original 16M file becomes 4M copied file. For netCDF-4 files that are based on HDF5, you can also use ncks from NCO.
 
 # Other Container that uses HDF5
 
-Chunking and compression always go together. 
+Any intermediate results from manipulating HDF5 data can be re-stored in HDF5. Here are two possibilities:
 
 ## MATLAB
 
@@ -91,7 +91,7 @@ However, good thing is that you can integrate MapReduce framework [4] and measur
 
 ## PyTable
 
-PyTable uses blosc compression.
+PyTable uses blosc compression, which is known to be very fast.
 
 
 # References
