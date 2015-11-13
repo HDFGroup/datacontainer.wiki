@@ -32,7 +32,17 @@ It is counter-intuitive that compression can improve performance because compres
 
 # Splitting
 
-It is possible to split datasets in one file into multiple files. 
+It is possible to split datasets in one file into multiple files. For example, 
+
+```
+(py34)ubuntu@test2:~$ h5copy -v  -i GSSTF_NCEP.3.1992.05.29.he5 -s '/HDF\
+EOS/GRIDS/NCEP/Data Fields/Tair_2m' -o GSSTF_NCEP.3.1992.05.29.tair.he5 \
+-d 'Tair_2m'
+Copying file <GSSTF_NCEP.3.1992.05.29.he5> and object </HDFEOS/GRIDS/NCE\
+P/Data Fields/Tair_2m> to file <GSSTF_NCEP.3.1992.05.29.tair.he5> and ob\
+ject <Tair_2m>
+```
+
 
 # Other Container that uses HDF5
 
