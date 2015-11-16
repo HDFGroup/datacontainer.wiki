@@ -44,7 +44,7 @@ If docker is not available, install the following softwares manually
 
 # Usage
 
-The jobs directory contains usage examples. Jobs that take long time can be shortened by running multiple instances via [nova](https://www.opensciencedatacloud.org/support/commandline.html).
+The jobs directory contains usage examples. Jobs that take long time can be shortened by running multiple instances via [nova](https://www.opensciencedatacloud.org/support/commandline.html). You can run up to 160 instances in OSDC. 
 
 ## Data products Tested
 
