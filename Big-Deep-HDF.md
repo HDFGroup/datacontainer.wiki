@@ -91,8 +91,12 @@ However, good thing is that you can integrate MapReduce framework [4] and measur
 
 ## PyTable
 
-PyTable uses blosc compression, which is known to be very fast. In addition, it allows you to query data in SQL style. 
+PyTable uses blosc compression, which is known to be very fast. In addition, it allows you to query data in SQL style. PyTable is particularly useful for saving results from clusters. To install PyTable on *ipcontroller* instance, issue the following commands.
 
+```
+export HDF5_DIR=/home/ubuntu/anaconda/envs/py34/
+pip install tables
+```
 
 
 # References
