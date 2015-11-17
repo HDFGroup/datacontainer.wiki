@@ -74,12 +74,12 @@ Scientists need to ingest data that are only relevant to their research.
 ## Taking time slices and converting them into time series at a global scale
 
 * Input: Time range
-* Output: HDF5 file that aggregates datasets over time
+* Output: HDF5 file that aggregated datasets over the input time range
 * Script: 
 
 ## Detecting anomaly and computing average/min/max/stdev from the actual time series. 
 
-* Input:
+* Input: 
 * Output:
 * Script: summary.py
 
