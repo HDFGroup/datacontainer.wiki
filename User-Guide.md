@@ -67,13 +67,21 @@ The following HDF4 products are used for other data container study teams. Some 
 Scientists need to ingest data that are only relevant to their research. 
 [Filtering](https://www.safaribooksonline.com/library/view/mapreduce-design-patterns/9781449341954/ch03.html) is very common pattern in MapReduce. 
 
-Input: Lat, Lon, Dataset value greater/less than X.
-Output: A list of file names that contain the matching values. Files that have _FillValue should not be returned.
-Script: 
+* Input: Lat, Lon, Dataset value greater/less than X.
+* Output: A list of file names that contain the matching values. Files that have _FillValue should not be returned.
+* Script: 
 
 ## Taking time slices and converting them into time series at a global scale
 
+* Input: Time range
+* Output: HDF5 file 
+* Script: 
+
 ## Detecting anomaly and computing average/min/max/stdev from the actual time series. 
+
+* Input:
+* Output:
+* Script: summary.py
 
 ## Computing pairwise similarity between different climate variables
 
