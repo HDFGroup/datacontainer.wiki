@@ -39,6 +39,11 @@ If you look at blosc_filter.c, you will find that the first 4 slots are reserved
 ```
    if(nelements < 4) nelements = 4;  /* First 4 slots reserved. */
 ```  
+You can repack with Blosc filter like below:
+```
+h5repack -L -l CHUNK=45x180 -f UD=32001,2,4,8 ~/TES-Aura_L3-CH4_r0000010410_F01_07.he5 test.he5
+```
+Blosc filter is sensitive to the parameters after 32001. For example, if you provide 1,4,8, it will throw an error.
 
 # Splitting
 
