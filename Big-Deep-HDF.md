@@ -29,7 +29,16 @@ To simulate different chunk size efficiently, you can try [h5repack](https://www
 
 # Compression
 
-It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck (e.g., slow network / disk compared to CPU) compression can boost the overall performance of your data analytics.  
+It is counter-intuitive that compression can improve performance because compression/decompression will take some CPU time. However, compression can reduce I/O size and if I/O is bottleneck (e.g., slow network / disk compared to CPU) compression can boost the overall performance of your data analytics.
+
+Compression in HDF5 utilizes filter plug-in for custom compression methods. 
+
+## Blosc Filter
+
+If you look at blosc_filter.c, you will find that the first 4 slots are reserved. 
+```
+   if(nelements < 4) nelements = 4;  /* First 4 slots reserved. */
+```  
 
 # Splitting
 
