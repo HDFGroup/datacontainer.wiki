@@ -113,6 +113,7 @@ We've tested on ____ hardware platforms. The table below summarizes results.
 |Repack| m1.small 2GB 1 VCPU  10GB Disk  | 22h  |NCEP | 7850 files / mafisc=1,0 chunk=45x180 |   
 |Repack| m1.small 2GB 1 VCPU  10GB Disk  | 4h 40m |NCEP | 7850 files / blosc=2,2,4 chunk=45x180 |   
 
+szip and mafisc repacking were done on two instances simultaneously. It seems that network bandwidth to/from OSDC Ceph storage is shared among instances. 
 
 ### Storage
 
