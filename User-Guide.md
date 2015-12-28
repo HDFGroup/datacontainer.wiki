@@ -17,8 +17,9 @@ Please read [tips](https://github.com/HDFGroup/datacontainer/blob/master/docs/os
 That will be the easiest way to duplicate our study results.
 The instance has only 5G of free space under /.
 
-It also has large set of public data which includes ASTER/MODIS. 
-The public data can be downloaded via UDR. 
+OSDC also has large set of public Earth data which includes ASTER/MODIS.
+There are at least 3,978,431 HDF4 files.
+The public data can be downloaded via rsync or UDR. 
 UDR requires openssl library and header to compile it. 
 
 `sudo apt-get install libssl-dev`
