@@ -1,4 +1,4 @@
-Welcome to the data container wiki!
+Welcome to the data container study wiki!
 
 Have you wondered how HDF5 will fare against Hadoop, (Sci)Spark, SciDB, Rasdaman, and AsterixDB?
 
