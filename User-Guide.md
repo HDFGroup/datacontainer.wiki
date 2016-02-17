@@ -136,6 +136,7 @@ This metric measures the maximum allowable data chunk in memory normalized by th
 
 The Summary.py script was used for testing. THREDDS was slower than local access but much faster than Hyrax. 
 EnableCF doesn't make big difference because the aggregated file is not a valid HDF-EOS5 file.
+
 |Chunk / Compression|Local|Hyrax 1.12 (EnableCF=true)|Hyrax 1.13 (EnableCF=true)|Hyrax 1.13 (EnableCF=false)|THREDDS|
 |-------------------|-----|--------------------------|--------------------------|---------------------------|-------|
 |None|	146.5	|3297.1	|1583.7|	1561.6	|961.2|
