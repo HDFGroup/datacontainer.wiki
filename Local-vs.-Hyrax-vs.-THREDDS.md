@@ -1,5 +1,7 @@
 Test data is a concatenated GSSTF NCEP3 HDF5 data. Dataset shape is 7501x720x1440.
 
+Test instance is he.xxlarge.
+
 The access pattern is reading 1x720x1440 and computing summary (min, max, stddev).
 
 The summary_local.py and summary_hyrax.py script was used for testing. 
