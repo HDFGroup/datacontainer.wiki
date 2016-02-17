@@ -132,14 +132,21 @@ This metric measures the maximum allowable data chunk in memory normalized by th
 |2015-11-03| 07:14|   Summary.py	|NCEP3	| None	  |      None	|    OSDC    |    m3.xlarge | 1  |      >2h |     11m48s |    s3://hdftest/ncep_summary_out_m3.xlarge.txt|
 |2015-11-16| 06:59 |  Summary.py  | NCEP3   | None    |       None     |   OSDC   |     m1.small  | 50   |    >?    |       0m7s    |       s3://hdftest/ncep_summary_out_m1_c50.txt|
 
-## Result reporting
+### Local vs. Hyrax vs. THREDDS
 
+|Chunk / Compression|Local|Hyrax 1.12 (EnableCF=true)|Hyrax 1.13 (EnableCF=true)|Hyrax 1.13 (EnableCF=false)|THREDDS|
+|-------------------|-----|--------------------------|--------------------------|---------------------------|-------|
+|None|	146.5	|3297.1	|1583.7|	1561.6	|961.2|
+|1x72x144 / gzip9|	317.6	|8575.8	|8300.5|17371.8	|1264.1|
+|25x20x20 / gzip9|	4131.0	|13946.5|12519.0|21709.4|6936.8|
+
+## Result reporting
 
 Users can determine what would be best for their use cases (science problems).
 
 # Demo Application
 
-We've created a demo application that utilizes HDF5 models with NCEP data.
+We've created a El Nino anomaly detection demo application that utilizes HDF5 models with NCEP data.
 
 # References
 1. http://www.cse.buffalo.edu/faculty/tkosar/datacloud2012/papers/datacloud2012_paper_1.pdf
