@@ -30,7 +30,7 @@ The first two layouts corresponding with the access pattern of the test driver (
 |Hyrax   |3,297.1  |8,575.8 |13,946.5 | 
 |h5serv  |2,470.8  |3,498.3 | 8,862.5 | 
 
-As the number of engine nodes was increased, performance improved initially, but quickly reached a point of
+For h5serv we investigated performance as the number of clients was increased.  As the number of engine nodes was increased, performance improved initially, but quickly reached a point of
 diminishing returns. Conclusion is that beyond 2 nodes the server became the bottleneck and adding more clients 
 didn't significantly increase performance. Going from 16 nodes to 32 actually saw a slight decrease in performance for compressed files.
 
