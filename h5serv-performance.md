@@ -1,6 +1,7 @@
 Tests of h5serv performance with varying number of clients.
 
 Test data is a concatenated GSSTF NCEP3 HDF5 data. Dataset shape is 7501x720x1440.
+All test runs are reported in seconds.
 
 Tests were run on the Open Science Data Cloud Griffin cluster.
 The HDF Server ran on on a he.xxlarge instance type (48GB RAM, 16 VCPU).
