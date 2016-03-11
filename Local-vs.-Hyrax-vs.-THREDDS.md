@@ -13,8 +13,8 @@ Hyrax 1.13 (EnableCF=false) test was performed in the order of None, 1x72x144, a
 THREDDS was slower than local access but much faster than Hyrax. 
 EnableCF should not make big difference because the aggregated file is not a valid HDF-EOS5 file. However, performance was bad when Chunk/Compression was used for EnableCF=false.
 
-|Chunk / Compression|Local|Hyrax 1.12 (EnableCF=true)|Hyrax 1.13 (EnableCF=true)|Hyrax 1.13 (EnableCF=false)|THREDDS|
-|-------------------|-----|--------------------------|--------------------------|---------------------------|-------|
-|None|	146.5	|3297.1	|1583.7|	1561.6	|961.2|
-|1x72x144 / gzip9|	317.6	|8575.8	|8300.5|17371.8	|1264.1|
-|25x20x20 / gzip9|	4131.0	|13946.5|12519.0|21709.4|6936.8|
+|Chunk / Compression|Local|Hyrax 1.12 (EnableCF=true)|Hyrax 1.13 (EnableCF=true)|Hyrax 1.13 (EnableCF=false)|THREDDS|h5serv|
+|-------------------|-----|--------------------------|--------------------------|---------------------------|-------|------|
+|None|	146.5	|3297.1	|1583.7|	1561.6	|961.2|2470.8|
+|1x72x144 / gzip9|	317.6	|8575.8	|8300.5|17371.8	|1264.1|3498.3|
+|25x20x20 / gzip9|	4131.0	|13946.5|12519.0|21709.4|6936.8|8862.5|
