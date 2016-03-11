@@ -37,6 +37,6 @@ are in seconds.
 
 * Write throughput was ~14MB/s (compared with ~30MB/s for scp across nodes in the cluster).
 
-* Read throughput was ~30MB/s which is the approx limit for network transfer speed in the cluster.
+* Read throughput was ~30MB/s.
 
   
